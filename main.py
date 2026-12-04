@@ -10,5 +10,9 @@ def health():
 
 @app.get("/calculate")
 def calculate():
-    n = 100000
-    return {"result": n * (n + 1) // 2}
+    result = 0
+
+    for i in range(1, 100001):
+        result += i
+
+    return {"result": result}
